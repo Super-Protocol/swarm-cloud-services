@@ -3,113 +3,113 @@
   "services": [
     {
       "name": "auth-service",
-      "file": "auth-service-01fb704d.zip",
-      "sha256": "01fb704dc4ce348e665b19d3e04e16f6f0360d76784befbda4f51a309234b655"
+      "file": "auth-service-8bf4eac7.zip",
+      "sha256": "8bf4eac78907ab737d64ac3394a5735efc99a35cb167ae96ba2ec1b7c1097822"
     },
     {
       "name": "cockroachdb",
-      "file": "cockroachdb-a5bc5897.zip",
-      "sha256": "a5bc5897cb69f52d3295723ab659019c870441f28f1273a496c787f03557b0ff"
+      "file": "cockroachdb-f422fce5.zip",
+      "sha256": "f422fce5a7e0c31c25d390b9b97066daf4bdd80836058b8aff0852aae25bb201"
     },
     {
       "name": "dns-manager",
-      "file": "dns-manager-0310c023.zip",
-      "sha256": "0310c023f3c8b849146c35755eff6ca6613377652a39f21ae2fbaf3bab0c62f3"
+      "file": "dns-manager-fda9b7b7.zip",
+      "sha256": "fda9b7b7a963750fd2b94ec73ab7c72b3e5048170e522939e68f88395db0f100"
     },
     {
       "name": "domain-initializer",
-      "file": "domain-initializer-6ecae762.zip",
-      "sha256": "6ecae762a38e219366d8ceaa1f1a4e30ef6921751bd9531b6ad56ed4d00c58db"
+      "file": "domain-initializer-1083ce89.zip",
+      "sha256": "1083ce892c3c83538ebcf311b3c24f61db49b7eda126dc18708961dd13f4611c"
     },
     {
       "name": "geo-ip-measurement",
-      "file": "geo-ip-measurement-6117d16d.zip",
-      "sha256": "6117d16d7f096b22714581cc7fae8bd6dbc6ddae7f084fc031174bba9aaba079"
+      "file": "geo-ip-measurement-e79712b6.zip",
+      "sha256": "e79712b6f73c26df914f46eb274b879da354ef35abbd4c2a91dde6301c6db166"
     },
     {
       "name": "harbor",
-      "file": "harbor-91ff88a3.zip",
-      "sha256": "91ff88a3e962ff5532a6703a18b7166adaa02a9c7cdcc52eba5f5a83cc85eb0b"
+      "file": "harbor-e92b244e.zip",
+      "sha256": "e92b244e19a5c034adb3303075297138390047bc80b26a19740a938983606e98"
     },
     {
       "name": "hw-measurement",
-      "file": "hw-measurement-dc2b9707.zip",
-      "sha256": "dc2b97076acc08dfad73c73ee9f2eb5749821d8a3c65f703f6cc9131b589f813"
+      "file": "hw-measurement-683eb9c4.zip",
+      "sha256": "683eb9c43349ca21998d0b6f1a8e3f83c512c19c44940e666fa4d2d49f1cdf68"
     },
     {
       "name": "knot",
-      "file": "knot-fedd877a.zip",
-      "sha256": "fedd877a3c467c67a4569d17bcbefb99a32ea24f7465f6d602d0e3cad187eb87"
+      "file": "knot-a3b3c293.zip",
+      "sha256": "a3b3c2932b7d12cbe992d1087261ab43b09a2d1120d91a264112e1bbf367d8ea"
     },
     {
       "name": "latency-measurement",
-      "file": "latency-measurement-a8d020d3.zip",
-      "sha256": "a8d020d3920a5849652ddedb4b8d53b2a0600920ab3db7adabf7868ad3051f28"
+      "file": "latency-measurement-0eb00ff3.zip",
+      "sha256": "0eb00ff3e10957dff6dc3850a3894b33756e65f7708adc1b956d7b0bfacc8133"
     },
     {
       "name": "minio",
-      "file": "minio-581bd7af.zip",
-      "sha256": "581bd7af7343f706380fcbe56446bc16857cb1ac95672bb5b491b66e65258433"
+      "file": "minio-dce0d320.zip",
+      "sha256": "dce0d320c8c2fb1abcee1eda18ba9e845095380f786ead7eabad5749d912c857"
     },
     {
       "name": "nats",
-      "file": "nats-9a586cef.zip",
-      "sha256": "9a586cef8585d4cfd3e5f83536607584c88566428f66191fb00bbca6b227268b"
+      "file": "nats-6e3255c0.zip",
+      "sha256": "6e3255c0aa77ba1bc79389b6d540495cd7a835417b551bff348a48d24f2afa85"
     },
     {
       "name": "openresty",
-      "file": "openresty-a0b9b939.zip",
-      "sha256": "a0b9b9397c44259fe85de7cd40b17830b46510133c47782af0610a2bf964742c"
+      "file": "openresty-3f8b0b8b.zip",
+      "sha256": "3f8b0b8ba53139f9814d83749e49844c71b89aad20e0d0446a2c640db37cfb9e"
     },
     {
       "name": "pki-authority",
-      "file": "pki-authority-fb029e48.zip",
-      "sha256": "fb029e48489c15896dfee4385530c5a00bacee3f56a756ecca7157079d4d4899"
+      "file": "pki-authority-96407ec9.zip",
+      "sha256": "96407ec9de97f11b67e8b10940b364b5a02a1b3cfeb5d04452848cde0c430f71"
     },
     {
       "name": "redis",
-      "file": "redis-edbde0fb.zip",
-      "sha256": "edbde0fb5a8a7d54b5ceeb1911aef30263f089ea89090feb7185346503eb8577"
+      "file": "redis-1f42e9a4.zip",
+      "sha256": "1f42e9a43a824cbf4c0cf25f34e6b6c141b15f3be1c15136405748e7af7cd140"
     },
     {
       "name": "redis-sentinel",
-      "file": "redis-sentinel-f251212e.zip",
-      "sha256": "f251212ebdbf8936b7a4caed4e10d123f3a90a3b5c58c8a7800446bb7fbc3632"
+      "file": "redis-sentinel-7937590b.zip",
+      "sha256": "7937590b2ccde01fe378d15f9e8ae765a83557c26e94a6aa7ebd57efd88e76f9"
     },
     {
       "name": "rke2",
-      "file": "rke2-3aadd54e.zip",
-      "sha256": "3aadd54e8a9e97a2833b970aa8ad7a8ef4b54480fbcd4b0f192a38c8ea211d95"
+      "file": "rke2-ca363e28.zip",
+      "sha256": "ca363e286bbc238b0003cfc4140d18cddccc1ff7aa5c68f99c7265e3a9bb978c"
     },
     {
       "name": "route-manager",
-      "file": "route-manager-7b65f3b3.zip",
-      "sha256": "7b65f3b3e1b406715c0d34548fe119c3eac302cc3af10f11b6fb09a52e797d91"
+      "file": "route-manager-bfb01513.zip",
+      "sha256": "bfb015138c4d8a5d1f8a57ff9f188b7f0f5ab98c3bfe599be81ac10996c60695"
     },
     {
       "name": "swarm-cloud-api",
-      "file": "swarm-cloud-api-273533aa.zip",
-      "sha256": "273533aa6523baf4547d148b89a3b5943a00cf543cba5b48c3de1ca1e4c06414"
+      "file": "swarm-cloud-api-2e54755c.zip",
+      "sha256": "2e54755c082549ccc4ab34ca0168ab4c0d529d5e9da568d624df78b94f5be775"
     },
     {
       "name": "swarm-cloud-ui",
-      "file": "swarm-cloud-ui-301ff007.zip",
-      "sha256": "301ff00779e8c9a55b82991697e9ba1ed1bfbfbedbcc5e8c18345b120d4e6041"
+      "file": "swarm-cloud-ui-cf09dbe7.zip",
+      "sha256": "cf09dbe7acf22fa5e49fce512d032f9281fe6df30b953735f20dac38b28f9fb3"
     },
     {
       "name": "swarm-gatekeeper-harbor",
-      "file": "swarm-gatekeeper-harbor-2efbeabe.zip",
-      "sha256": "2efbeabeb919fac27073cdefb86d9703b7b4a9dad142fd5b634def0b11c4855d"
+      "file": "swarm-gatekeeper-harbor-8c1c1346.zip",
+      "sha256": "8c1c1346f4171758492a04681313af8eccb2b56279e75a4ff43874ae25862ae3"
     },
     {
       "name": "swarm-gatekeeper-s3",
-      "file": "swarm-gatekeeper-s3-cc197251.zip",
-      "sha256": "cc197251e8b7e3af8b7c7cbe2b9a6ffd35f886d1fd4c348d434dba7520859121"
+      "file": "swarm-gatekeeper-s3-aa44413c.zip",
+      "sha256": "aa44413c918019354ec618611fd2f0602738b8402a0d6faf8ff34d8a7cbcbc27"
     },
     {
       "name": "wireguard",
-      "file": "wireguard-ebf39bdf.zip",
-      "sha256": "ebf39bdfa1b3ed102a878f5cb44ee7ea9464f26566c759d7b1d3e611cad1f3a7"
+      "file": "wireguard-ec1c7446.zip",
+      "sha256": "ec1c74465f7ebd5083e89c7be6950d4006f978e7ac372caad170136971d7b3a2"
     }
   ]
 }
