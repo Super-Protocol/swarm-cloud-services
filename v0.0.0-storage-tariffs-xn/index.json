@@ -1,0 +1,125 @@
+{
+  "version": "v0.0.0-storage-tariffs-xn",
+  "services": [
+    {
+      "name": "auth-service",
+      "file": "auth-service-3bbc8051.zip",
+      "sha256": "3bbc8051f80c44a8ba2a2924fac66ef3fee28b8c1cc31059ef325db9fc0bad7b"
+    },
+    {
+      "name": "cockroachdb",
+      "file": "cockroachdb-a85a859f.zip",
+      "sha256": "a85a859f39724fb15562bfb505d2cecc1a3850fad3d5a8f2213b407ab4bafd23"
+    },
+    {
+      "name": "dns-manager",
+      "file": "dns-manager-dc01e4ae.zip",
+      "sha256": "dc01e4ae4d19ea9d916609ac0cdceb2d686a6bdcc4579135a06b9af2585d47fd"
+    },
+    {
+      "name": "domain-initializer",
+      "file": "domain-initializer-3557b81a.zip",
+      "sha256": "3557b81ab60ea2ac50be42859b9d765a89819399d0fa4af4918c9c30a5124e2b"
+    },
+    {
+      "name": "geo-ip-measurement",
+      "file": "geo-ip-measurement-05244cd3.zip",
+      "sha256": "05244cd32590d082925133f39b8227e3727f0e4b4cdfc86a98cf14dba36f9557"
+    },
+    {
+      "name": "harbor",
+      "file": "harbor-a37ab492.zip",
+      "sha256": "a37ab492d68850d93173da2a3e4e5fe7e6896da8b31886b6b21da04b79a7afc9"
+    },
+    {
+      "name": "hw-measurement",
+      "file": "hw-measurement-94dfe258.zip",
+      "sha256": "94dfe2587641e3461449895b0eef9fea5f57919fedbae99d35b087e406bdb82f"
+    },
+    {
+      "name": "knot",
+      "file": "knot-66c54ebf.zip",
+      "sha256": "66c54ebf7e66158289026375f34a4af833c01dd6675311539e39b6d3e8b62a6d"
+    },
+    {
+      "name": "latency-measurement",
+      "file": "latency-measurement-be3cffc9.zip",
+      "sha256": "be3cffc90c4c48fe892e4b20b6e9b89d23b7e3541e246fd7b836f496783b19fd"
+    },
+    {
+      "name": "minio",
+      "file": "minio-b3fb4965.zip",
+      "sha256": "b3fb49653054ac66c541783c0f5a55b63a1d099af29225221ec9a20494f544c3"
+    },
+    {
+      "name": "nats",
+      "file": "nats-546d8d2a.zip",
+      "sha256": "546d8d2ae7e8ab0a3c21b9e9afc3d5c58322856826da2439f01f397719d49cf6"
+    },
+    {
+      "name": "openresty",
+      "file": "openresty-c1a32134.zip",
+      "sha256": "c1a32134341cc5eaa1b69d791b54e6cef59139e517811ed34a40a0174c10c51d"
+    },
+    {
+      "name": "pki-authority",
+      "file": "pki-authority-4fc08c78.zip",
+      "sha256": "4fc08c788e3de053488f213cdb8bbda7f46f233372d83dee35546f260af95478"
+    },
+    {
+      "name": "redis-sentinel",
+      "file": "redis-sentinel-eaa5739e.zip",
+      "sha256": "eaa5739e392e40c5b75661105a578de81d25c982cbcd4902f3b9b64b53b53c2d"
+    },
+    {
+      "name": "redis",
+      "file": "redis-54fd02a5.zip",
+      "sha256": "54fd02a541ab4f1d158d832e7be39a36c212c4c212cf2553aade4cdb7c5acacd"
+    },
+    {
+      "name": "rke2",
+      "file": "rke2-df815f51.zip",
+      "sha256": "df815f510995582bdf93ab44a2419d47b23555f1d739d3d0086a0583a24c0d30"
+    },
+    {
+      "name": "rook-ceph",
+      "file": "rook-ceph-0c196858.zip",
+      "sha256": "0c1968586141afa8c968f3ca0d813bda5b069a7c93e7a42f3f1802e24c59f125"
+    },
+    {
+      "name": "route-manager",
+      "file": "route-manager-50d4b99e.zip",
+      "sha256": "50d4b99e81d41f2f644400c5d838e9f5cdf5e15af8e95974c18d02f8d27a25c3"
+    },
+    {
+      "name": "sealed-backup",
+      "file": "sealed-backup-939675cc.zip",
+      "sha256": "939675ccd1c721f917c944da92ea31ce558bd2cd1293690d13e3db72931e0eb9"
+    },
+    {
+      "name": "swarm-cloud-api",
+      "file": "swarm-cloud-api-e67f31df.zip",
+      "sha256": "e67f31df41b395ef2e2e5faadc26e28b96a1024b94750ef745a511f99e40021d"
+    },
+    {
+      "name": "swarm-cloud-ui",
+      "file": "swarm-cloud-ui-a75a9b89.zip",
+      "sha256": "a75a9b89a07454f4dce127e53dc73867a3409e30e1b450a2543295362ffb2b84"
+    },
+    {
+      "name": "swarm-gatekeeper-harbor",
+      "file": "swarm-gatekeeper-harbor-e1342676.zip",
+      "sha256": "e134267691bd2be7c4540451f093fccfd6c1827720053329ab0ad84bfdea4b3d"
+    },
+    {
+      "name": "swarm-gatekeeper-s3",
+      "file": "swarm-gatekeeper-s3-38f7efa8.zip",
+      "sha256": "38f7efa8b93b7b93f44d8d6885edfc239e7b516b79e23171e63074b2bd4a3ba1"
+    },
+    {
+      "name": "wireguard",
+      "file": "wireguard-eb8ad22e.zip",
+      "sha256": "eb8ad22e4f854c61add80ee7fc56195e25045baf89cf12bbb2cfae696924ed8b"
+    }
+  ]
+}
